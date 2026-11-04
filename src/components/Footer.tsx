@@ -18,9 +18,6 @@ export default function Footer() {
               className="inline-flex items-center gap-3 self-start"
             >
               <Logo size="lg" />
-              <span className="text-lg font-semibold leading-tight text-[#1A2B6D]" style={heading}>
-                BILAN CONSEIL<br />PATRIMOINE
-              </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm text-[#1A2B6D] leading-relaxed">
               Cabinet indépendant de conseil patrimonial.<br />

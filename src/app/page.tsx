@@ -122,8 +122,8 @@ export default function Home() {
               className="h-full"
             >
               <Card className="h-full flex flex-col overflow-hidden glass-card p-0">
-                <div className="h-40 w-full flex-shrink-0 overflow-hidden rounded-t-lg">
-                  <Image src={v.img} alt="" width={1200} height={400} className="h-full w-full object-cover" />
+                <div className="h-40 w-full flex-shrink-0 overflow-hidden">
+                  <Image src={v.img} alt="" width={1200} height={400} className="h-full w-full object-cover object-top" />
                 </div>
                 <CardContent className="p-6 flex-1 flex flex-col justify-start">
                   <h3 className="text-xl font-semibold leading-tight" style={{ fontFamily: "var(--font-heading)" }}>{v.title}</h3>

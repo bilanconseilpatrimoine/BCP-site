@@ -2,38 +2,21 @@ import Image from "next/image";
 
 type LogoSize = "sm" | "md" | "lg";
 
-interface LogoProps {
-  size?: LogoSize;
-  priority?: boolean;
-  className?: string;
-}
-
-const SIZE_MAP: Record<LogoSize, { cls: string; px: number }> = {
-  sm: { cls: "h-8 w-8", px: 32 },
-  md: { cls: "h-10 w-10", px: 40 },
-  lg: { cls: "h-12 w-12", px: 48 },
+const SIZE_MAP: Record<LogoSize, string> = {
+  sm: "h-8",
+  md: "h-14",
+  lg: "h-16",
 };
 
-export const Logo = ({ size = "md", priority = false, className = "" }: LogoProps) => {
-  const { cls, px } = SIZE_MAP[size];
-
-  return (
-    <span
-      className={["logo-frame", "logo-frame--circle", "shrink-0", cls, className]
-        .filter(Boolean)
-        .join(" ")}
-      aria-hidden={false}
-    >
-      <Image
-        src="/logos/LOGO_BCP.jpg"
-        alt="Bilan Conseil Patrimoine"
-        width={px * 2}
-        height={px * 2}
-        priority={priority}
-        sizes={`${px}px`}
-      />
-    </span>
-  );
-};
+export const Logo = ({ size = "md", priority = false, className = "" }: { size?: LogoSize; priority?: boolean; className?: string }) => (
+  <Image
+    src="/logos/Logo_BCP_complet_transparent.png"
+    alt="Bilan Conseil Patrimoine"
+    width={879}
+    height={211}
+    priority={priority}
+    className={["w-auto shrink-0", SIZE_MAP[size], className].join(" ")}
+  />
+);
 
 export default Logo;

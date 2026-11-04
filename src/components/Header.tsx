@@ -28,13 +28,6 @@ export const Header = () => {
           className="inline-flex items-center gap-3"
         >
           <Logo size="md" priority />
-          <div className="flex flex-col items-center">
-            <div className="flex items-center gap-2">
-              <span className="text-lg font-semibold text-[#1A2B6D]" style={{ fontFamily: "var(--font-heading)" }}>BILAN</span>
-              <span className="text-lg font-semibold text-[#1A2B6D]" style={{ fontFamily: "var(--font-heading)" }}>CONSEIL</span>
-            </div>
-            <span className="text-lg font-semibold text-[#1A2B6D]" style={{ fontFamily: "var(--font-heading)" }}>PATRIMOINE</span>
-          </div>
         </Link>
 
         {/* Responsive nav - Desktop */}
