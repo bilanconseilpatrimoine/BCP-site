@@ -41,7 +41,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-10%" }}
                 variants={initialVariants}
                 transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}
-                className="mt-6 xl:mt-8 2xl:mt-10 max-w-2xl text-4xl font-semibold uppercase leading-[1.18] tracking-[0.02em] sm:text-5xl md:text-[3.25rem] lg:text-[3.45rem] xl:text-[41px]"
+                className="mt-6 xl:mt-8 2xl:mt-10 max-w-2xl text-4xl font-semibold uppercase leading-[1.18] tracking-[0.02em] sm:text-5xl md:text-[3.25rem] lg:text-[3.45rem] xl:text-[38px]"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 Votre patrimoine, à la mesure de vos ambitions.
